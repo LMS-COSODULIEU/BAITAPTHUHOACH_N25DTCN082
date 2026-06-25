@@ -1,6 +1,3 @@
--- =============================================
--- HỆ THỐNG QUẢN LÝ KHÓA HỌC TRUNG TÂM ĐÀO TẠO
--- =============================================
 
 -- 1. TẠO CẤU TRÚC BẢNG
 CREATE DATABASE IF NOT EXISTS trung_tam_dao_tao;
